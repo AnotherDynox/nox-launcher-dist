@@ -659,13 +659,13 @@
           }
         },
         {
-          "id": "journeymap:journeymap:1.21.1-6.0.4@jar",
-          "name": "Journeymap",
+          "id": "xaero.minimap:xaerominimap:26.6.0@jar",
+          "name": "Xaero's Minimap",
           "type": "FabricMod",
           "artifact": {
-            "size": 4191472,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/assets-v1/journeymap-fabric-1.21.1-6.0.4.jar",
-            "MD5": "330b95947632f8bed9997a403a33c93e"
+            "size": 2234556,
+            "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/W4dcLcUs/xaerominimap-fabric-1.21.1-26.6.0.jar",
+            "MD5": "19b4a2fa10cf4153c51ff0e1e2c6efe7"
           }
         },
         {
@@ -1084,9 +1084,9 @@
           "name": "PokeNav",
           "type": "FabricMod",
           "artifact": {
-            "size": 26236841,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-30f/pokenav-0.1.0.jar",
-            "MD5": "73a017d798c0dd62eb1dffa2e61a9e70"
+            "size": 26368639,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-30g/pokenav-0.1.0.jar",
+            "MD5": "74753d16a2ab8be8e11de03676cb64ce"
           }
         },
         {

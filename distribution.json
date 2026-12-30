@@ -884,9 +884,9 @@
           "name": "NoxCrates",
           "type": "FabricMod",
           "artifact": {
-            "size": 199368,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-30/noxcrates-0.1.0.jar",
-            "MD5": "849fe65bdd64057e48b7ef1c34526ef4"
+            "size": 199297,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-30b/noxcrates-0.1.0.jar",
+            "MD5": "d7229e45106d480f4d535f69c336a7ff"
           }
         },
         {

@@ -1084,9 +1084,9 @@
           "name": "PokeNav",
           "type": "FabricMod",
           "artifact": {
-            "size": 26368639,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-30g/pokenav-0.1.0.jar",
-            "MD5": "74753d16a2ab8be8e11de03676cb64ce"
+            "size": 27424602,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-30h/pokenav-0.1.0.jar",
+            "MD5": "c4ed8dde3c9209b57b086ea83969f396"
           }
         },
         {

@@ -165,15 +165,15 @@
           }
         },
         {
-  "id": "com.noxclans:noxclans:0.1.0@jar",
-  "name": "NoxClans",
-  "type": "FabricMod",
-  "artifact": {
-    "size": 211638,
-    "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/assets-v1/noxclans-0.1.0.jar",
-    "MD5": "b01762d5f7d755e3f7a048f8c96458d8"
-  }
-},
+          "id": "com.noxclans:noxclans:0.1.0@jar",
+          "name": "NoxClans",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 211953,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-30/noxclans-0.1.0.jar",
+            "MD5": "ee98be26912f455a99a704586055b073"
+          }
+        },
         {
           "id": "generated.fabricmod:badoptimizations:2.4.1@jar",
           "name": "BadOptimizations",
@@ -254,14 +254,14 @@
             "MD5": "053a2df9d6563598880ee1fe95bb5cc7"
           }
         },
-                {
-          "id": "us.timinc.mc.cobblemon.capturexp:capture_xp:1.8.1-fabric-1.3.0@jar",
+        {
+          "id": "us.timinc.mc.cobblemon.capturexp:capture_xp:1.8.4-fabric-1.3.0@jar",
           "name": "Cobblemon Capture XP",
           "type": "FabricMod",
           "artifact": {
             "size": 23382,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/assets-v1/capturexp-fabric-1.8.1-1.3.0.jar",
-            "MD5": "02947bc26913b7710d626cf09c7f13be"
+            "url": "https://cdn.modrinth.com/data/LBl4Qguc/versions/Sc6S9mBv/capturexp-fabric-1.8.4-1.3.0.jar",
+            "MD5": "ff3fe75db982cb83340ca3bf544ae3d1"
           }
         },
         {
@@ -364,14 +364,14 @@
             "MD5": "875686694669573a33b75dc843c212ed"
           }
         },
-             {
-          "id": "com.cobblemon.mod:cobblemon:1.8.1+1.21.1@jar",
+        {
+          "id": "com.cobblemon.mod:cobblemon:1.8.4+1.21.1@jar",
           "name": "Cobblemon",
           "type": "FabricMod",
           "artifact": {
-            "size": 137391338,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/mods-v1/Cobblemon-fabric-1.8.1%2B1.21.1.jar",
-            "MD5": "508e825d834c4ad354ff12cdf2b3a76c"
+            "size": 139966403,
+            "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
+            "MD5": "717372480c2254cddc8b5a031ec4e7fa"
           }
         },
         {
@@ -648,7 +648,10 @@
           "id": "mezz.jei:jei:19.21.2.313@jar",
           "name": "Just Enough Items",
           "type": "FabricMod",
-          "required": { "value": false, "def": false },
+          "required": {
+            "value": false,
+            "def": false
+          },
           "artifact": {
             "size": 1481367,
             "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/assets-v1/jei-1.21.1-fabric-19.21.2.313.jar",
@@ -695,14 +698,14 @@
             "MD5": "c432cd0ce7f8dc715acd559d44d524cf"
           }
         },
-                {
-          "id": "generated.fabricmod:mega_showdown:fabric-1.2.0+1.8.1+1.21.1-release@jar",
+        {
+          "id": "generated.fabricmod:mega_showdown:fabric-1.4+1.8.4+1.21.1-release@jar",
           "name": "Mega_showdown",
           "type": "FabricMod",
           "artifact": {
-            "size": 20152218,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/assets-v1/mega_showdown-fabric-1.2.0%2B1.8.1%2B1.21.1-release.jar",
-            "MD5": "f51a99a2f7b7ad3e18e4bd73f2bafa0d"
+            "size": 20276173,
+            "url": "https://cdn.modrinth.com/data/SszvX85I/versions/ZyP6pGGc/mega_showdown-fabric-1.4%2B1.8.4%2B1.21.1-release.jar",
+            "MD5": "8166d75d33ab30145463266f611855f7"
           }
         },
         {
@@ -755,7 +758,7 @@
             "MD5": "b2b9c53a887c100f780708c4f36db6c4"
           }
         },
-                {
+        {
           "id": "me.justahuman:more_cobblemon_tweaks:1.3.5@jar",
           "name": "MoreCobblemonTweaks",
           "type": "FabricMod",
@@ -860,32 +863,32 @@
           "name": "NoxCare (Cliente)",
           "type": "FabricMod",
           "artifact": {
-            "size": 116050,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-10-21f/noxcare-client-1.0.0.jar",
-            "MD5": "db003bdd8bd95c9ea65aaee4303af76f"
+            "size": 126807,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-30/noxcare-client-1.0.0.jar",
+            "MD5": "57a4015ccaa352ec27564221fb79161f"
           }
         },
         {
-  "id": "crate_types.json",
-  "name": "NoxCrates - crate_types.json",
-  "type": "File",
-  "artifact": {
-    "size": 412,
-    "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/assets-v1/crate_types.json",
-    "MD5": "7d18518d91211726ece62617dff85f36",
-    "path": "config/noxcrates/crate_types.json"
-  }
-},
-{
-  "id": "com.noxcrates:noxcrates:0.1.0@jar",
-  "name": "NoxCrates",
-  "type": "FabricMod",
-  "artifact": {
-    "size": 32847,
-    "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/assets-v1/noxcrates-0.1.0.jar",
-    "MD5": "65e1fc7319ed8ac03a80f86d14214904"
-  }
-},
+          "id": "crate_types.json",
+          "name": "NoxCrates - crate_types.json",
+          "type": "File",
+          "artifact": {
+            "size": 412,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/assets-v1/crate_types.json",
+            "MD5": "7d18518d91211726ece62617dff85f36",
+            "path": "config/noxcrates/crate_types.json"
+          }
+        },
+        {
+          "id": "com.noxcrates:noxcrates:0.1.0@jar",
+          "name": "NoxCrates",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 199368,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-30/noxcrates-0.1.0.jar",
+            "MD5": "849fe65bdd64057e48b7ef1c34526ef4"
+          }
+        },
         {
           "id": "com.noxgym:noxgym:0.1.0@jar",
           "name": "NoxGym",
@@ -917,15 +920,15 @@
           }
         },
         {
-  "id": "generated.fabricmod:lootr:1.21.1-1.11.38.126@jar",
-  "name": "Lootr",
-  "type": "FabricMod",
-  "artifact": {
-    "size": 1071683,
-    "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/assets-v1/lootr-fabric-1.21.1-1.11.38.126.jar",
-    "MD5": "3f60d9418e9146084d86946efe6a331a"
-  }
-},
+          "id": "generated.fabricmod:lootr:1.21.1-1.11.38.126@jar",
+          "name": "Lootr",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1071683,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/assets-v1/lootr-fabric-1.21.1-1.11.38.126.jar",
+            "MD5": "3f60d9418e9146084d86946efe6a331a"
+          }
+        },
         {
           "id": "com.noxraids:noxraids:0.1.0@jar",
           "name": "NoxRaids",
@@ -941,9 +944,9 @@
           "name": "NoxRanked",
           "type": "FabricMod",
           "artifact": {
-            "size": 2416404,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/assets-v1/noxranked-0.1.0.jar",
-            "MD5": "41ddf88edd9144101d2c458e7aed2611"
+            "size": 2433095,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-30/noxranked-0.1.0.jar",
+            "MD5": "7b83aea504d3b8a09bc5d6ec1fbad443"
           }
         },
         {
@@ -951,9 +954,9 @@
           "name": "NoxRogue",
           "type": "FabricMod",
           "artifact": {
-            "size": 415770,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-10-11/noxrogue-0.1.0.jar",
-            "MD5": "d27223af3c3c06124569d4bb40fb5333"
+            "size": 421034,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-30/noxrogue-0.1.0.jar",
+            "MD5": "2cb1f7a4f3dccd8fba859b7ccf9cd057"
           }
         },
         {
@@ -971,9 +974,9 @@
           "name": "NoxSpawner",
           "type": "FabricMod",
           "artifact": {
-            "size": 31542,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/assets-v1/noxspawner-0.1.0.jar",
-            "MD5": "560035d85fa87385699e7745da917ff8"
+            "size": 41108,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-30/noxspawner-0.1.0.jar",
+            "MD5": "cb4d07720609e8306daa2ab3456d9207"
           }
         },
         {
@@ -981,9 +984,9 @@
           "name": "NoxTCG",
           "type": "FabricMod",
           "artifact": {
-            "size": 127216634,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-11-09/noxtcg-0.1.0.jar",
-            "MD5": "902dadf9dcc3d231f9323009c125857c"
+            "size": 127312428,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-30/noxtcg-0.1.0.jar",
+            "MD5": "122c64bfbb046ff102500b6e85888dc1"
           }
         },
         {
@@ -1081,9 +1084,9 @@
           "name": "PokeNav",
           "type": "FabricMod",
           "artifact": {
-            "size": 26148536,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-11-04b/pokenav-0.1.0.jar",
-            "MD5": "1792211f809e1a0d18cb1c2376f587d4"
+            "size": 26178837,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-30/pokenav-0.1.0.jar",
+            "MD5": "ab145668ff1f14f8dcaa9aea6f0701fd"
           }
         },
         {
@@ -1117,13 +1120,13 @@
           }
         },
         {
-          "id": "com.gitlab.srcmc:rctapi:0.15.2-beta-nox1@jar",
+          "id": "com.gitlab.srcmc:rctapi:0.16.2-beta@jar",
           "name": "Radical Cobblemon Trainers API",
           "type": "FabricMod",
           "artifact": {
-            "size": 234235,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/assets-v1/rctapi-fabric-1.21.1-0.15.2-beta-nox1.jar",
-            "MD5": "f68c47c124c23bd29fb397bc12d945d6"
+            "size": 267864,
+            "url": "https://cdn.modrinth.com/data/CBfM2yw7/versions/DoQNDXAU/rctapi-fabric-1.21.1-0.16.2-beta.jar",
+            "MD5": "f50a7b37d424a1f43529d46e74cdefbb"
           }
         },
         {
@@ -1256,14 +1259,14 @@
             "MD5": "3da1b1056bb9b19eee8957a537e6c5e0"
           }
         },
-                {
-          "id": "us.timinc.mc.cobblemon.timcore:tim_core:1.8.1-fabric-1.33.0@jar",
+        {
+          "id": "us.timinc.mc.cobblemon.timcore:tim_core:1.8.4-fabric-1.38.1@jar",
           "name": "Tim Core",
           "type": "FabricMod",
           "artifact": {
-            "size": 304575,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/assets-v1/timcore-fabric-1.8.1-1.33.0.jar",
-            "MD5": "05dcdcbb4d3bba49387b08326f2d655c"
+            "size": 345303,
+            "url": "https://cdn.modrinth.com/data/lVP9aUaY/versions/S7h2evzC/timcore-fabric-1.8.4-1.38.1.jar",
+            "MD5": "6406dbbcc09f5df4d4ee2dcfdd50e8a6"
           }
         },
         {

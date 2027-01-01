@@ -984,9 +984,9 @@
           "name": "NoxTCG",
           "type": "FabricMod",
           "artifact": {
-            "size": 127378575,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-31q/noxtcg-0.1.0.jar",
-            "MD5": "a834625b336b2135451f5fcb79cc4cba"
+            "size": 127381045,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-31r/noxtcg-0.1.0.jar",
+            "MD5": "cb077f69115b569f074741e9b205d8ea"
           }
         },
         {

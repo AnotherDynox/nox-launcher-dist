@@ -944,9 +944,9 @@
           "name": "NoxRanked",
           "type": "FabricMod",
           "artifact": {
-            "size": 2459615,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-31q/noxranked-0.1.0.jar",
-            "MD5": "1cd5711fd374800c8d739ba92dac7b3d"
+            "size": 2461666,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-31s/noxranked-0.1.0.jar",
+            "MD5": "254d0d5db144b3d29238c9ab5e98ee57"
           }
         },
         {
@@ -1084,9 +1084,9 @@
           "name": "PokeNav",
           "type": "FabricMod",
           "artifact": {
-            "size": 27717674,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-31q/pokenav-0.1.0.jar",
-            "MD5": "f49e966c25f22385c1b01545f3a61eab"
+            "size": 27746874,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-31s/pokenav-0.1.0.jar",
+            "MD5": "79761e7e865fc966c38f58e70808604a"
           }
         },
         {

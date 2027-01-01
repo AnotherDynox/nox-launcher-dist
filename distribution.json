@@ -869,6 +869,16 @@
           }
         },
         {
+          "id": "dev.marnock:cobbleskies:1.34.6@jar",
+          "name": "Cobblemon: Living Skies (por DeetPooter)",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1247390,
+            "url": "https://mediafilez.forgecdn.net/files/10721/592/Cobblemon-Living-Skies-1.34.6-Fabric-1.21.1.jar",
+            "MD5": "d835b71603d514ac884a1e4ee93462e2"
+          }
+        },
+        {
           "id": "crate_types.json",
           "name": "NoxCrates - crate_types.json",
           "type": "File",
@@ -1379,6 +1389,16 @@
             "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/assets-v1/Chronicles_Part2_Minimap.zip",
             "MD5": "e5b5dc914760e642c31bd7456be41598",
             "path": "resourcepacks/Chronicles_Part2_Minimap.zip"
+          }
+        },
+        {
+          "id": "cobbleskies-client.toml",
+          "name": "Living Skies - configuracion",
+          "type": "File",
+          "artifact": {
+            "size": 530,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2027-01-01a/cobbleskies-client.toml",
+            "path": "config/cobbleskies-client.toml"
           }
         }
       ]

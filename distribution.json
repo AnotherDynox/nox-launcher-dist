@@ -894,9 +894,9 @@
           "name": "NoxCrates",
           "type": "FabricMod",
           "artifact": {
-            "size": 199297,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-12-30b/noxcrates-0.1.0.jar",
-            "MD5": "d7229e45106d480f4d535f69c336a7ff"
+            "size": 200673,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2027-01-01c/noxcrates-0.1.0.jar",
+            "MD5": "f88f47f33f96070f533535f8980d4dab"
           }
         },
         {
@@ -1094,9 +1094,9 @@
           "name": "PokeNav",
           "type": "FabricMod",
           "artifact": {
-            "size": 27926225,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2027-01-01b/pokenav-0.1.0.jar",
-            "MD5": "273156dc8869133dd72ae6d3e4a1e259"
+            "size": 27926512,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2027-01-01c/pokenav-0.1.0.jar",
+            "MD5": "5f37d17e73eacd84ad5bdd983ee6a2d5"
           }
         },
         {
@@ -1374,9 +1374,9 @@
           "name": "ChroniclesPart1_Pokemon.zip",
           "type": "File",
           "artifact": {
-            "size": 18884626,
-            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2026-10-11/ChroniclesPart1_Pokemon.zip",
-            "MD5": "8b249b10bc06c7cdd4d46be7ad508d71",
+            "size": 19002275,
+            "url": "https://github.com/AnotherDynox/nox-launcher-dist/releases/download/update-2027-01-01c/ChroniclesPart1_Pokemon.zip",
+            "MD5": "a1aa211e09a6a86c029ad1c35a3a6d07",
             "path": "resourcepacks/ChroniclesPart1_Pokemon.zip"
           }
         },
